@@ -1,0 +1,153 @@
+/* packtrack.se. Colours and fonts as in src/theme/variables.scss. */
+@font-face {
+  font-family: Forum;
+  src: url('/forum-latin-400.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  src: url('/nunito-sans-latin-400.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-weight: 700;
+  src: url('/nunito-sans-latin-700.woff2') format('woff2');
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #fff5ec;
+  color: #2f2e2e;
+  font:
+    17px/1.6 'Nunito Sans',
+    system-ui,
+    sans-serif;
+  overflow-wrap: break-word;
+}
+.top,
+.text,
+.bottom {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.top {
+  padding-top: 24px;
+}
+.top__name {
+  color: #a8551f;
+  font:
+    26px Forum,
+    Georgia,
+    serif;
+  text-decoration: none;
+}
+
+a {
+  color: #7e3e14;
+  text-underline-offset: 2px;
+}
+a:focus-visible {
+  outline: 3px solid #5c703d;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+h1,
+h2 {
+  font-family: Forum, Georgia, serif;
+  font-weight: 400;
+  line-height: 1.2;
+}
+h1 {
+  margin: 28px 0 12px;
+  font-size: clamp(32px, 7vw, 44px);
+}
+h2 {
+  margin: 40px 0 10px;
+  font-size: 27px;
+}
+p {
+  margin: 0 0 14px;
+}
+ul,
+ol {
+  margin: 0 0 14px;
+  padding-left: 22px;
+}
+li {
+  margin-bottom: 6px;
+}
+
+table {
+  width: 100%;
+  margin: 0 0 20px;
+  border: 1px solid #e5d6c6;
+  border-radius: 18px;
+  border-spacing: 0;
+  background: #fff;
+  font-size: 16px;
+  line-height: 1.45;
+}
+th,
+td {
+  padding: 12px 16px;
+  text-align: left;
+  vertical-align: top;
+}
+td {
+  border-top: 1px solid #f3ebe2;
+}
+
+.bottom {
+  margin-top: 48px;
+  padding-bottom: 40px;
+}
+.bottom__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding-top: 20px;
+  border-top: 1px solid #e5d6c6;
+}
+.bottom__links [aria-current] {
+  color: #5a524b;
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  table,
+  tbody,
+  tr,
+  td {
+    display: block;
+  }
+  tr {
+    padding: 12px 16px;
+  }
+  tr + tr {
+    border-top: 1px solid #e5d6c6;
+  }
+  td {
+    padding: 0 0 6px;
+    border: 0;
+  }
+  td:first-child {
+    font-weight: 700;
+  }
+  td:not(:first-child)::before {
+    content: attr(data-label) ': ';
+    color: #5a524b;
+  }
+}
