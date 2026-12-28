@@ -1,0 +1,204 @@
+/* allatassar.se/katt. Colours and fonts as in the cat app, src/cat/theme.scss. */
+@font-face {
+  font-family: 'Bodoni Moda';
+  font-weight: 500;
+  src: url('bodoni-moda-latin-500.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: Figtree;
+  src: url('figtree-latin-400.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: Figtree;
+  font-weight: 600;
+  src: url('figtree-latin-600.woff2') format('woff2');
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+body {
+  margin: 0;
+  background: #21130e;
+  color: #f4e9df;
+  font:
+    16px/1.5 Figtree,
+    system-ui,
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+:focus-visible {
+  outline: 3px solid #efb083;
+  outline-offset: 2px;
+}
+p,
+h1,
+dl,
+dd {
+  margin: 0;
+}
+.page {
+  max-width: 480px;
+  margin: 0 auto;
+}
+.note {
+  padding: 40px 20px;
+}
+
+.top {
+  position: relative;
+}
+.top__view {
+  height: 400px;
+  overflow: hidden;
+}
+.top__photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+.top__view::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgb(33 19 14 / 0%) 50%, rgb(33 19 14 / 80%) 84%, #21130e 99%);
+  content: '';
+}
+.top__heading {
+  position: absolute;
+  right: 20px;
+  bottom: 2px;
+  left: 20px;
+  z-index: 1;
+  font:
+    600 18px/1.4 Figtree,
+    system-ui,
+    sans-serif;
+}
+.top--plain .top__heading {
+  position: static;
+  padding: 40px 20px 0;
+}
+.top__ask {
+  display: block;
+}
+.top__name {
+  display: block;
+  font:
+    500 clamp(44px, 19vw, 76px) / 0.98 'Bodoni Moda',
+    Didot,
+    serif;
+}
+
+.body {
+  padding: 20px 20px 28px;
+}
+.body--home {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding-top: 72px;
+}
+.window {
+  align-self: center;
+  margin-bottom: 44px;
+}
+.title {
+  font:
+    500 clamp(38px, 12.8vw, 50px) / 1.05 'Bodoni Moda',
+    Didot,
+    serif;
+}
+.lead {
+  margin: 18px 0 32px;
+  font-size: 18px;
+}
+
+.call--shown {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 10px;
+}
+.call__error {
+  margin-top: 10px;
+}
+.call__text {
+  font-size: 20px;
+  font-weight: 600;
+}
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 56px;
+  padding: 8px 12px;
+  border: 1px solid #efb083;
+  border-radius: 4px;
+  background: #efb083;
+  color: #2a150b;
+  font:
+    600 17px/1.3 Figtree,
+    system-ui,
+    sans-serif;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button--outline {
+  border-color: #8a6a58;
+  background: transparent;
+  color: #f4e9df;
+}
+.button:disabled {
+  opacity: 0.6;
+}
+
+.facts {
+  margin-top: 18px;
+  border-top: 1px solid #4b342a;
+}
+.facts__row {
+  padding: 13px 0;
+  border-bottom: 1px solid #4b342a;
+}
+.facts dt {
+  color: #cdb8a9;
+  font-size: 14px;
+}
+.facts dd {
+  margin-top: 2px;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: pre-line;
+}
+.second {
+  display: block;
+  width: 100%;
+  max-height: 80vh;
+  margin-top: 22px;
+  border-radius: 4px;
+  object-fit: contain;
+}
+.advice {
+  margin-top: 20px;
+}
+.by {
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid #4b342a;
+  color: #cdb8a9;
+  font-size: 14px;
+}
+.body--home .by {
+  margin-top: auto;
+}

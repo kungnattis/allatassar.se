@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Har du sett den här katten?</title>
+    <meta name="description" content="En katt har sprungit bort. Titta gärna efter den." />
+    <meta property="og:title" content="Har du sett den här katten?" />
+    <meta property="og:description" content="Öppna för att se bilden och var den sågs senast." />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#21130e" />
+    <link rel="icon" type="image/png" href="/katt/favicon.png" />
+    <link rel="stylesheet" href="/katt/style.css" />
+    <script type="module" src="/katt/page.js" data-url="https://bnzrvqgkvzcjqsddsvsy.supabase.co" data-key="sb_publishable_BY2U9a6xQI6KqcN9KrPI_w_jgvBX_JZ"></script>
+  </head>
+  <body>
+    <main class="page" id="page" aria-live="polite">
+      <p class="note" id="status">Hämtar sidan …</p>
+      <noscript><p class="note">Slå på JavaScript i webbläsaren för att se sidan.</p></noscript>
+    </main>
+
+    <template id="lost">
+      <header class="top">
+        <div class="top__view"><img class="top__photo" alt="" /></div>
+        <h1 class="top__heading"><span class="top__ask">Har du sett</span> <span class="top__name"></span></h1>
+      </header>
+      <div class="body">
+        <div class="call">
+          <button class="button" type="button">Visa numret</button>
+          <p class="call__error" role="alert" hidden>Det gick inte att hämta numret. Försök igen.</p>
+        </div>
+        <dl class="facts">
+          <div class="facts__row">
+            <dt>Sågs senast</dt>
+            <dd data-fact="seen"></dd>
+          </div>
+          <div class="facts__row">
+            <dt>Kännetecken</dt>
+            <dd data-fact="looks"></dd>
+          </div>
+          <div class="facts__row">
+            <dt>Om katten</dt>
+            <dd data-fact="about"></dd>
+          </div>
+        </dl>
+        <img class="second" alt="" />
+        <p class="advice"></p>
+        <p class="by">Sidan är gjord i appen Alla Tassar Katt.</p>
+      </div>
+    </template>
+
+    <template id="home">
+      <div class="body body--home">
+        <svg class="window" aria-hidden="true" width="230" height="290" viewBox="0 0 230 290">
+          <path d="M0 115a115 115 0 0 1 230 0v163H0z" fill="#efb083" />
+          <path d="M115 0v278M0 118h230" stroke="#21130e" stroke-width="5" />
+          <path
+            d="M78 278c-10-52 2-92 24-106-8-9-11-20-10-31l-2-29 19 14c8-3 17-3 25 0l19-14-2 29c1 11-2 22-10 31 22 14 34 54 24 106z"
+            fill="#21130e"
+          />
+          <path d="M160 268c26 2 34-14 29-34" fill="none" stroke="#21130e" stroke-width="13" stroke-linecap="round" />
+          <path d="M0 278h230v10H0z" fill="#8a6a58" />
+        </svg>
+        <h1 class="title">Den här katten är hemma igen</h1>
+        <p class="lead">Tack för att du ville hjälpa till att leta.</p>
+        <p class="by">Sidan är gjord i appen Alla Tassar Katt.</p>
+      </div>
+    </template>
+
+    <template id="gone">
+      <div class="body body--home">
+        <h1 class="title">Sidan finns inte längre</h1>
+        <p class="lead">Länken är avstängd, eller så saknas en bit av den.</p>
+        <p class="by">Sidan är gjord i appen Alla Tassar Katt.</p>
+      </div>
+    </template>
+
+    <template id="failed">
+      <div class="body body--home">
+        <h1 class="title">Det gick inte att hämta sidan</h1>
+        <p class="lead">Kontrollera att du har internet och försök igen.</p>
+        <button class="button" type="button">Försök igen</button>
+      </div>
+    </template>
+  </body>
+</html>
